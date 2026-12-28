@@ -1,6 +1,5 @@
 package com.ashishdev.userservice.dto;
 
-import com.ashishdev.userservice.entity.UserEntiry;
 import lombok.Data;
 
 @Data
